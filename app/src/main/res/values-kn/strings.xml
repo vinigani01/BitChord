@@ -18,7 +18,7 @@
 <string name="save">ಉಳಿಸಿ</string>
 <string name="close">ಮುಚ್ಚಿ</string>
 <string name="back">ಹಿಂದೆ</string>
-<string name="settings">ಸೆಟ್ಟಿಂಗ್‌</string>
+<string name="settings">ಸಂಯೋಜನೆ</string>
 <string name="search">ಹುಡುಕಿ</string>
 <string name="clear_search">ತೆರವು</string>
 <string name="library">ಲೈಬ್ರರಿ</string>
@@ -32,9 +32,9 @@
 <string name="local_music">ಸ್ಥಳೀಯ ಸಂಗೀತ</string>
   
 <string name="search_source_addons">ಆಡ್-ಆನ್‌</string>
-<string name="search_addons_none">ಯಾವುದೇ ಆಡ್-ಆನ್‌ ಸಕ್ರಿಯವಾಗಿಲ್ಲ. ಸೆಟ್ಟಿಂಗ್‌ಗಳು → ಮೂಲಗಳು ಎಂಬಲ್ಲಿ ಸೇರಿಸಿ.</string>
+<string name="search_addons_none">ಯಾವುದೇ ಆಡ್-ಆನ್‌ ಸಕ್ರಿಯವಾಗಿಲ್ಲ. ಸಂಯೋಜನೆಗಳು → ಮೂಲಗಳು ಎಂಬಲ್ಲಿ ಸೇರಿಸಿ.</string>
 <string name="addon_blocked_title">ಈ ಹಾಡು ಪ್ಲೇ ಆಗುತ್ತಿಲ್ಲ</string>
-<string name="addon_blocked_quality">%1$s ನಲ್ಲಿ ಆಡಿಯೊ ಗುಣಮಟ್ಟವನ್ನು %2$s ಗೆ ಹೊಂದಿಸಿದೆ. %3$s ನಿಂದ ಬರುವ ಹಾಡುಗಳು ಲಾಸ್‌ಲೆಸ್‌ನಲ್ಲಿ ಮಾತ್ರ ಪ್ಲೇ ಆಗುತ್ತವೆ — ಇದನ್ನು ಪ್ಲೇ ಮಾಡಲು ಸೆಟ್ಟಿಂಗ್‌ಗಳು → ಆಡಿಯೊ ಗುಣಮಟ್ಟ ಎಂಬಲ್ಲಿ ಬದಲಿಸಿ.</string>
+<string name="addon_blocked_quality">%1$s ನಲ್ಲಿ ಆಡಿಯೊ ಗುಣಮಟ್ಟವನ್ನು %2$s ಗೆ ಹೊಂದಿಸಿದೆ. %3$s ನಿಂದ ಬರುವ ಹಾಡುಗಳು ಲಾಸ್‌ಲೆಸ್‌ನಲ್ಲಿ ಮಾತ್ರ ಪ್ಲೇ ಆಗುತ್ತವೆ — ಇದನ್ನು ಪ್ಲೇ ಮಾಡಲು ಸಂಯೋಜನೆಗಳು → ಆಡಿಯೊ ಗುಣಮಟ್ಟ ಎಂಬಲ್ಲಿ ಬದಲಿಸಿ.</string>
 <string name="addon_blocked_watch">ನಿಮ್ಮ ವಾಚ್ ಮೂಲಕ ಸಂಗೀತ ಪ್ಲೇ ಆಗುತ್ತಿದೆ, ಇದು ಆಡಿಯೊವನ್ನು ಲಾಸ್‌ಲೆಸ್‌ಗಿಂತ ಕಡಿಮೆ ಮಟ್ಟಕ್ಕೆ ಸೀಮಿತಗೊಳಿಸುತ್ತದೆ. ನಿಮ್ಮ ಫೋನ್ ಮತ್ತೆ ಸಂಗೀತವನ್ನು ನಿಯಂತ್ರಿಸಿದ ನಂತರ %1$s ನಿಂದ ಹಾಡುಗಳು ಪ್ಲೇ ಆಗುತ್ತವೆ.</string>
 <string name="download_addon_left_out_title">%1$s ಬಿಟ್ಟು ಡೌನ್‌ಲೋಡ್ ಆಗುತ್ತಿದೆ</string>
 <string name="download_addon_not_allowed">%1$s ಡೌನ್‌ಲೋಡ್‌ಗಳನ್ನು ಅನುಮತಿಸುವುದಿಲ್ಲ, ಆದ್ದರಿಂದ ನಿಮ್ಮ ಹಾಡುಗಳನ್ನು ಇತರ ಮೂಲಗಳಿಂದ ಉಳಿಸಲಾಗುತ್ತಿದೆ.</string>
@@ -103,7 +103,7 @@
 <string name="recent_searches">ಇತ್ತೀಚಿನ ಹುಡುಕಾಟ</string>
 <string name="clear">ತೆರವು</string>
 <string name="search_hint">ಕಲಾವಿದರು, ಹಾಡುಗಳು, ಸಾಹಿತ್ಯ ಇನ್ನಷ್ಟು</string>
-<string name="settings_search_hint">ಸೆಟ್ಟಿಂಗ್‌ ಹುಡುಕಿ</string>
+<string name="settings_search_hint">ಸಂಯೋಜನೆ ಹುಡುಕಿ</string>
 <string name="settings_search_empty">“%1$s” ಗೆ ಯಾವುದೇ ಹೊಂದಾಣಿಕೆಗಳಿಲ್ಲ</string>
 <string name="recent_search_edit">“%1$s” ತಿದ್ದಿ</string>
 <string name="recent_search_remove">ಹುಡುಕಾಟದಿಂದ “%1$s” ತೆಗೆದುಹಾಕಿ</string>
@@ -154,7 +154,7 @@
 <string name="image_cache_cleared">ಚಿತ್ರ ಕ್ಯಾಶ್ ತೆರವು ಆಗಿದೆ</string>
 <string name="no_equalizer">ಈ ಸಾಧನದಲ್ಲಿ ಸಿಸ್ಟಮ್ ಈಕ್ವಲೈಸರ್ ಇಲ್ಲ</string>
 <string name="no_dolby_atmos">ಈ ಸಾಧನದಲ್ಲಿ Dolby Atmos ಪ್ಯಾನೆಲ್ ಇಲ್ಲ</string>
-<string name="dolby_atmos_open_failed">Dolby Atmos ಸೆಟ್ಟಿಂಗ್‌ ತೆರೆಯಲು ಆಗಲಿಲ್ಲ</string>
+<string name="dolby_atmos_open_failed">Dolby Atmos ಸಂಯೋಜನೆ ತೆರೆಯಲು ಆಗಲಿಲ್ಲ</string>
 <string name="update_available">ನವೀಕರಣ ಲಭ್ಯವಿದೆ: v%1$s</string>
 <string name="software_update">ಸಾಫ್ಟ್‌ವೇರ್ ನವೀಕರಣ</string>
 <string name="update_available_body">bitchord %1$s ಡೌನ್‌ಲೋಡ್ ಮಾಡಲು ಲಭ್ಯವಿದೆ.</string>
@@ -219,9 +219,9 @@
 <string name="replay_subtitle">ನಿಮ್ಮ ಟಾಪ್ ಹಾಡುಗಳು, ಕಲಾವಿದರು, ಆಲ್ಬಂಗಳು ಮತ್ತು ಪ್ರಕಾರಗಳು</string>
 <string name="work_out_genres">ಪ್ರಕಾರಗಳನ್ನು ನೋಡಿ</string>
 <string name="export_data">ಡೇಟಾ ರಫ್ತು</string>
-<string name="export_data_subtitle">ಸೆಟ್ಟಿಂಗ್‌ ಮತ್ತು ಕೇಳುವಿಕೆಯ ಇತಿಹಾಸ, ಒಂದೇ JSON ಫೈಲ್ ಆಗಿ</string>
+<string name="export_data_subtitle">ಸಂಯೋಜನೆ ಮತ್ತು ಕೇಳುವಿಕೆಯ ಇತಿಹಾಸ, ಒಂದೇ JSON ಫೈಲ್ ಆಗಿ</string>
 <string name="import_data">ಡೇಟಾ ಆಮದು</string>
-<string name="import_data_subtitle">ಈ ಸಾಧನದ ಸೆಟ್ಟಿಂಗ್‌ ಮತ್ತು ಇತಿಹಾಸವನ್ನು ಬದಲಿಸುತ್ತದೆ</string>
+<string name="import_data_subtitle">ಈ ಸಾಧನದ ಸಂಯೋಜನೆ ಮತ್ತು ಇತಿಹಾಸವನ್ನು ಬದಲಿಸುತ್ತದೆ</string>
 <string name="import_backup_title">ಬ್ಯಾಕಪ್ ಆಮದಿಸುವುದೇ?</string>
 <string name="choose_file">ಫೈಲ್ ಆರಿಸಿ</string>
 <string name="top_artists">ಟಾಪ್ ಕಲಾವಿದರು</string>
@@ -432,7 +432,7 @@
 <string name="refresh_rate">ರಿಫ್ರೆಶ್ ದರ</string>
 <string name="high_performance_before_enabling">ಸಕ್ರಿಯವಾಗಿಸುವ ಮೊದಲು</string>
 <string name="high_performance_battery_warning">ಮೊದಲು BitChord ನ ಬ್ಯಾಟರಿ ಬಳಕೆಯನ್ನು ನಿರ್ಬಂಧರಹಿತ (Unrestricted) ಗೆ ಹೊಂದಿಸಿ. ಹೆಚ್ಚಿನ ರಿಫ್ರೆಶ್ ದರಗಳು ಹೆಚ್ಚು ಬ್ಯಾಟರಿ, CPU ಮತ್ತು GPU ಬಳಸುತ್ತವೆ ಮತ್ತು ನಿಮ್ಮ ಸಾಧನವನ್ನು ಬಿಸಿ ಮಾಡಬಹುದು.</string>
-<string name="open_battery_settings">ಬ್ಯಾಟರಿ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ತೆರೆಯಿರಿ</string>
+<string name="open_battery_settings">ಬ್ಯಾಟರಿ ಸಂಯೋಜನೆಗಳನ್ನು ತೆರೆಯಿರಿ</string>
 <string name="enable_high_performance_title">ಹೆಚ್ಚಿನ ಕಾರ್ಯಕ್ಷಮತೆ ಮೋಡ್ ಸಕ್ರಿಯಗೊಳಿಸುವುದೇ?</string>
 <string name="enable_high_performance_confirmation">BitChord ನ ಬ್ಯಾಟರಿ ಬಳಕೆಯನ್ನು ನಿರ್ಬಂಧರಹಿತ (Unrestricted) ಗೆ ಹೊಂದಿಸಿದ್ದರೆ ಮಾತ್ರ ಸಕ್ರಿಯಗೊಳಿಸಿ. ಸಾಧನವು ಬಿಸಿಯಾದಾಗ ಅಥವಾ ಬ್ಯಾಟರಿ ಕಡಿಮೆಯಾದಾಗ Android ಇನ್ನೂ ರಿಫ್ರೆಶ್ ದರವನ್ನು ಮಿತಿಗೊಳಿಸಬಹುದು.</string>
 <string name="enable">ಸಕ್ರಿಯ</string>
@@ -537,7 +537,7 @@
 <string name="wifi">Wi-Fi</string>
 <string name="mobile_data">ಮೊಬೈಲ್ ಡೇಟಾ</string>
 <string name="couldnt_load_tracks">ಈ ಹಾಡು‌ಗಳನ್ನು ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ</string>
-<string name="wifi_only_download_refusal">ಡೌನ್‌ಲೋಡ್‌ಗಳು Wi-Fi ಗೆ ಸೀಮಿತವಾಗಿವೆ. ಮೊಬೈಲ್ ಡೇಟಾ ಬಳಸಲು ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಅದನ್ನು ಆಫ್ ಮಾಡಿ.</string>
+<string name="wifi_only_download_refusal">ಡೌನ್‌ಲೋಡ್‌ಗಳು Wi-Fi ಗೆ ಸೀಮಿತವಾಗಿವೆ. ಮೊಬೈಲ್ ಡೇಟಾ ಬಳಸಲು ಸಂಯೋಜನೆಗಳಲ್ಲಿ ಅದನ್ನು ಆಫ್ ಮಾಡಿ.</string>
 <string name="pinned_playlist_limit">ಕೇವಲ %1$d ಪ್ಲೇಪಟ್ಟಿಗಳನ್ನು ಮಾತ್ರ ಪಿನ್ ಮಾಡಬಹುದು</string>
 <string name="downloaded_playlist">ಡೌನ್‌ಲೋಡ್ ಮಾಡಿದ ಪ್ಲೇಪಟ್ಟಿ</string>
 <string name="library_sign_in_description">ನಿಮ್ಮ ಇಷ್ಟಪಟ್ಟ ಹಾಡುಗಳು, ಪ್ಲೇಪಟ್ಟಿಗಳು ಮತ್ತು YouTube Music ಇತಿಹಾಸವನ್ನು ನೋಡಲು ನಿಮ್ಮ Google ಖಾತೆಗೆ ಸೈನ್ ಇನ್ ಮಾಡಿ.</string>
@@ -863,7 +863,7 @@
 <string name="webdav">WebDAV</string>
 <string name="webdav_subtitle">ನಿಮ್ಮ ಸರ್ವರ್‌ನಲ್ಲಿರುವ ಸಂಗೀತ</string>
 <string name="webdav_not_configured">ಮೂಲಗಳ ಅಡಿಯಲ್ಲಿ ಸರ್ವರ್ ಅನ್ನು ಸಂಪರ್ಕಿಸಿ</string>
-<string name="webdav_empty">WebDAV ಸರ್ವರ್‌ನಲ್ಲಿ ಯಾವುದೇ ಆಡಿಯೊ ಫೈಲ್‌ಗಳು ಕಂಡುಬಂದಿಲ್ಲ. ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ URL ಪರಿಶೀಲಿಸಿ.</string>
+<string name="webdav_empty">WebDAV ಸರ್ವರ್‌ನಲ್ಲಿ ಯಾವುದೇ ಆಡಿಯೊ ಫೈಲ್‌ಗಳು ಕಂಡುಬಂದಿಲ್ಲ. ಸಂಯೋಜನೆಗಳಲ್ಲಿ URL ಪರಿಶೀಲಿಸಿ.</string>
 <string name="webdav_description">WebDAV ಸಂಗೀತ ಫೋಲ್ಡರ್‌ಗೆ BitChord ಅನ್ನು ನಿರ್ದೇಶಿಸಿ — ನಿಮ್ಮ Nextcloud Music ಡೈರೆಕ್ಟರಿ ಅಥವಾ WebDAV ಬೆಂಬಲಿಸುವ ಯಾವುದೇ ಸರ್ವರ್.</string>
 <string name="webdav_server_url">ಸರ್ವರ್ URL</string>
 <string name="webdav_server_url_hint">https://cloud.example.com/remote.php/dav/files/user/Music</string>
@@ -924,10 +924,10 @@
 <string name="replay_genres_disabled_subtitle">ಇದು ಆಫ್ ಆಗಿರುವಾಗ ರೀಪ್ಲೇ ಪ್ರಕಾರದ ಚಾರ್ಟ್ ಮರೆಯಾಗಿರುತ್ತದೆ</string>
 <string name="swipe_plays_next">ಹಾಡನ್ನು ಸ್ವೈಪ್ ಮಾಡಿದರೆ ಅದು ಮುಂದೆ ಪ್ಲೇ ಆಗುತ್ತದೆ</string>
 <string name="swipe_adds_to_queue">ನಿಷ್ಕ್ರಿಯವಾದಾಗ, ಸ್ವೈಪ್ ಮಾಡುವುದರಿಂದ ಹಾಡು ಸರದಿಯ ಕೊನೆಗೆ ಸೇರುತ್ತದೆ</string>
-<string name="import_backup_warning">ಇದು ಈ ಸಾಧನದ ಸೆಟ್ಟಿಂಗ್‌ ಮತ್ತು ಕೇಳುವಿಕೆಯ ಇತಿಹಾಸವನ್ನು ಫೈಲ್‌ನ ವಿಷಯಗಳೊಂದಿಗೆ ಬದಲಿಸುತ್ತದೆ. ನೀವು ಅದನ್ನು ಇರಿಸಿಕೊಳ್ಳಲು ಬಯಸಿದರೆ ಮೊದಲು ಪ್ರಸ್ತುತ ಡೇಟಾವನ್ನು ರಫ್ತು ಮಾಡಿ.</string>
+<string name="import_backup_warning">ಇದು ಈ ಸಾಧನದ ಸಂಯೋಜನೆ ಮತ್ತು ಕೇಳುವಿಕೆಯ ಇತಿಹಾಸವನ್ನು ಫೈಲ್‌ನ ವಿಷಯಗಳೊಂದಿಗೆ ಬದಲಿಸುತ್ತದೆ. ನೀವು ಅದನ್ನು ಇರಿಸಿಕೊಳ್ಳಲು ಬಯಸಿದರೆ ಮೊದಲು ಪ್ರಸ್ತುತ ಡೇಟಾವನ್ನು ರಫ್ತು ಮಾಡಿ.</string>
 <string name="youtube_music_account">YouTube Music ಖಾತೆ</string>
 <string name="tap_to_sign_in_google">Google ನೊಂದಿಗೆ ಸೈನ್ ಇನ್ ಆಗಲು ತಟ್ಟಿ</string>
-<string name="export_succeeded">ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಮತ್ತು %1$s ರಫ್ತು ಮಾಡಿದೆ</string>
+<string name="export_succeeded">ಸಂಯೋಜನೆಗಳು ಮತ್ತು %1$s ರಫ್ತು ಮಾಡಿದೆ</string>
 <string name="export_failed">ರಫ್ತು ವಿಫಲವಾಗಿದೆ: %1$s</string>
 <string name="import_succeeded">v%2$s ನಿಂದ %1$s ಆಮದು ಮಾಡಿದೆ</string>
 <string name="import_failed">ಆಮದು ವಿಫಲವಾಗಿದೆ: %1$s</string>
@@ -1080,7 +1080,7 @@
 <string name="output_precision">ಔಟ್‌ಪುಟ್ ನಿಖರತೆ</string>
 <string name="prefer_usb_dac">USB DAC ಗೆ ಆದ್ಯತೆ ನೀಡಿ</string>
 <string name="bit_perfect_output">ಬಿಟ್-ಪರ್ಫೆಕ್ಟ್ ಔಟ್‌ಪುಟ್</string>
-<string name="bit_perfect_bypassed_footer">ಬಿಟ್-ಪರ್ಫೆಕ್ಟ್ ಔಟ್‌ಪುಟ್ ಸಿದ್ಧವಾಗಿದೆ, ಆದ್ದರಿಂದ ಮಸುಕಾದ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಬೈಪಾಸ್ ಮಾಡಲಾಗಿದೆ ಮತ್ತು Dolby Atmos ಆವೃತ್ತಿಗಳನ್ನು ವಿನಂತಿಸಲಾಗುವುದಿಲ್ಲ. DAC ಸಂಪರ್ಕ ಕಡಿತಗೊಂಡಾಗ ಅಥವಾ ಮೋಡ್ ಆಫ್ ಆದಾಗ ಅವು ಮತ್ತೆ ಕೆಲಸ ಮಾಡುತ್ತವೆ.</string>
+<string name="bit_perfect_bypassed_footer">ಬಿಟ್-ಪರ್ಫೆಕ್ಟ್ ಔಟ್‌ಪುಟ್ ಸಿದ್ಧವಾಗಿದೆ, ಆದ್ದರಿಂದ ಮಸುಕಾದ ಸಂಯೋಜನೆಗಳನ್ನು ಬೈಪಾಸ್ ಮಾಡಲಾಗಿದೆ ಮತ್ತು Dolby Atmos ಆವೃತ್ತಿಗಳನ್ನು ವಿನಂತಿಸಲಾಗುವುದಿಲ್ಲ. DAC ಸಂಪರ್ಕ ಕಡಿತಗೊಂಡಾಗ ಅಥವಾ ಮೋಡ್ ಆಫ್ ಆದಾಗ ಅವು ಮತ್ತೆ ಕೆಲಸ ಮಾಡುತ್ತವೆ.</string>
 <string name="bit_perfect_sheet_warning">ಹಾಡು ಅನ್ನು ಬದಲಾಯಿಸದೆ DAC ಗೆ ಕಳುಹಿಸುತ್ತದೆ. ಈಕ್ವಲೈಸರ್, ಲೌಡ್‌ನೆಸ್ ಸಾಮಾನ್ಯೀಕರಣ, ಕ್ರಾಸ್‌ಫೇಡ್, ಆಟೊಮಿಕ್ಸ್, ಪ್ಲೇಬ್ಯಾಕ್ ವೇಗ ಮತ್ತು BitChord ನ ವಾಲ್ಯೂಮ್ ಅನ್ನು ಬೈಪಾಸ್ ಮಾಡಲಾಗುತ್ತದೆ.</string>
 <string name="bit_perfect_mode_off_subtitle">ಆಡಿಯೊ Android ನ ಮಿಕ್ಸರ್ ಮತ್ತು BitChord ನ ಎಫೆಕ್ಟ್‌ಗಳ ಮೂಲಕ ಹೋಗುತ್ತದೆ.</string>
 <string name="bit_perfect_mode_usb_android">USB DAC</string>
@@ -1171,7 +1171,7 @@
 <string name="source_downloads_off">ಸ್ಟ್ರೀಮಿಂಗ್ ಮಾತ್ರ</string>
 <string name="lossless_output_permission">ಬ್ಲೂಟೂತ್ ಕೋಡೆಕ್ ಪರಿಶೀಲಿಸಿ</string>
 <string name="lossless_output_permission_denied">ಹತ್ತಿರದ ಸಾಧನಗಳ ಅನುಮತಿ ಆಫ್ ಆಗಿದೆ</string>
-<string name="lossless_output_permission_denied_detail">ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ತೆರೆಯಲು ತಟ್ಟಿ ಮತ್ತು ಹತ್ತಿರದ ಸಾಧನಗಳನ್ನು ಅನುಮತಿಸಿ — ಅದಿಲ್ಲದೆ ನಾವು ನಿಮ್ಮ ಬ್ಲೂಟೂತ್ ಕೋಡೆಕ್ ಅನ್ನು ಓದಲು ಸಾಧ್ಯವಿಲ್ಲ</string>
+<string name="lossless_output_permission_denied_detail">ಸಂಯೋಜನೆಗಳನ್ನು ತೆರೆಯಲು ತಟ್ಟಿ ಮತ್ತು ಹತ್ತಿರದ ಸಾಧನಗಳನ್ನು ಅನುಮತಿಸಿ — ಅದಿಲ್ಲದೆ ನಾವು ನಿಮ್ಮ ಬ್ಲೂಟೂತ್ ಕೋಡೆಕ್ ಅನ್ನು ಓದಲು ಸಾಧ್ಯವಿಲ್ಲ</string>
 <string name="lossless_output_permission_detail">LDAC, LHDC ಅಥವಾ Samsung UHQ ಹೆಡ್‌ಫೋನ್‌ಗಳು ಲಾಸ್‌ಲೆಸ್-ಮಾತ್ರ ಆಡ್-ಆನ್‌ಗಳನ್ನು ಅನ್‌ಲಾಕ್ ಮಾಡಲು ಹತ್ತಿರದ ಸಾಧನಗಳನ್ನು ಅನುಮತಿಸಿ</string>
 <string name="cached_songs">ಕ್ಯಾಶ್ ಮಾಡಿದ ಹಾಡುಗಳು</string>
 <string name="cached_songs_subtitle">ಕ್ಯಾಶ್‌ನಲ್ಲಿರುವ YouTube ಮತ್ತು JioSaavn ಹಾಡುಗಳು</string>
@@ -1216,7 +1216,7 @@
 <string name="onboarding_title">ಲಕ್ಷಾಂತರ ಹಾಡುಗಳು, BitChord ನಲ್ಲಿ ಸ್ಟ್ರೀಮ್ ಮಾಡಿ</string>
 <string name="onboarding_name_prompt">ನಾವು ನಿಮ್ಮನ್ನು ಏನೆಂದು ಕರೆಯಬೇಕು?</string>
 <string name="onboarding_name_hint">ನಿಮ್ಮ ಹೆಸರು</string>
-<string name="onboarding_name_footer">ನೀವು ಒಟ್ಟಿಗೆ ಕೇಳಿ ಬಳಸುವಾಗ ಸ್ನೇಹಿತರು ಇದನ್ನು ನೋಡುತ್ತಾರೆ. ನೀವು ನಂತರ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಇದನ್ನು ಬದಲಾಯಿಸಬಹುದು.</string>
+<string name="onboarding_name_footer">ನೀವು ಒಟ್ಟಿಗೆ ಕೇಳಿ ಬಳಸುವಾಗ ಸ್ನೇಹಿತರು ಇದನ್ನು ನೋಡುತ್ತಾರೆ. ನೀವು ನಂತರ ಸಂಯೋಜನೆಗಳಲ್ಲಿ ಇದನ್ನು ಬದಲಾಯಿಸಬಹುದು.</string>
 <string name="onboarding_next">ಮುಂದೆ</string>
 <string name="onboarding_connect_title">ನಿಮ್ಮ YouTube ಖಾತೆಯನ್ನು ಸಂಪರ್ಕಿಸಿ</string>
 <string name="onboarding_connect_body">ನಿಮ್ಮ ಲೈಬ್ರರಿ, ಪ್ಲೇಪಟ್ಟಿಗಳು ಮತ್ತು ಮಿಕ್ಸ್‌ಗಳನ್ನು ನಿಮ್ಮೊಂದಿಗೆ ತನ್ನಿ, ಮತ್ತು ಸ್ನೇಹಿತರೊಂದಿಗೆ ಒಟ್ಟಿಗೆ ಕೇಳಿ ಪಾರ್ಟಿಯನ್ನು ಪ್ರಾರಂಭಿಸಿ.</string>
@@ -1321,7 +1321,7 @@
 <string name="drive_rename_title">ಈ ಫೋನ್ ಮರುಹೆಸರಿಸಿ</string>
 <string name="drive_rename_message">ನಿಮ್ಮ ಇತರ ಸಾಧನಗಳು ಈ ಫೋನ್ ಅನ್ನು ಈ ಹೆಸರಿನಿಂದ ತೋರಿಸುತ್ತವೆ.</string>
 <string name="drive_restore_as_done">ಈಗ %1$s ಆಗಿ ಸಿಂಕ್ ಆಗುತ್ತಿದೆ · %2$s</string>
-<string name="drive_restore_as_footer">ಈ ಫೋನ್ ನೀವು ಆರಿಸುವ ಸಾಧನವಾಗುತ್ತದೆ: ಅದರ ಕೇಳುವಿಕೆಯ ಇತಿಹಾಸ ಮತ್ತು ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಈ ಫೋನ್‌ನದ್ದನ್ನು ಬದಲಾಯಿಸುತ್ತವೆ.</string>
+<string name="drive_restore_as_footer">ಈ ಫೋನ್ ನೀವು ಆರಿಸುವ ಸಾಧನವಾಗುತ್ತದೆ: ಅದರ ಕೇಳುವಿಕೆಯ ಇತಿಹಾಸ ಮತ್ತು ಸಂಯೋಜನೆಗಳು ಈ ಫೋನ್‌ನದ್ದನ್ನು ಬದಲಾಯಿಸುತ್ತವೆ.</string>
 <string name="drive_restore_as_header">ಹೀಗೆ ಮರುಸ್ಥಾಪಿಸಿ</string>
 <string name="drive_restore_as_subtitle">ಮುಂದುವರಿಸಲು ನಿಮ್ಮ Drive ನಲ್ಲಿ ಸಾಧನವನ್ನು ಆರಿಸಿ</string>
 <string name="drive_restore_as_title">ಇನ್ನೊಂದು ಸಾಧನವಾಗಿ ಮರುಸ್ಥಾಪಿಸಿ</string>
@@ -1336,7 +1336,7 @@
 <string name="drive_this_phone_header">ಈ ಫೋನ್</string>
 <string name="drive_this_phone_subtitle">ಈ ಫೋನ್ ಬ್ಯಾಕಪ್ ಆಗುವ ಸಾಧನ</string>
 <string name="drive_restore_confirm_title">%1$s ಆಗಿ ಮರುಸ್ಥಾಪಿಸುವುದೇ?</string>
-<string name="drive_restore_confirm_body">ಈ ಫೋನ್ %1$s ಆಗುತ್ತದೆ. ಇದರ ಕೇಳುವಿಕೆಯ ಇತಿಹಾಸ ಮತ್ತು ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಈ ಫೋನ್‌ನದ್ದನ್ನು ಬದಲಾಯಿಸುತ್ತವೆ, ಮತ್ತು ಇಂದಿನಿಂದ ಈ ಫೋನ್ %1$s ಆಗಿ ಸಿಂಕ್ ಆಗುತ್ತದೆ. ಸೈನ್-ಇನ್‌ಗಳನ್ನು ಸೇರಿಸಲಾಗಿಲ್ಲ.</string>
+<string name="drive_restore_confirm_body">ಈ ಫೋನ್ %1$s ಆಗುತ್ತದೆ. ಇದರ ಕೇಳುವಿಕೆಯ ಇತಿಹಾಸ ಮತ್ತು ಸಂಯೋಜನೆಗಳು ಈ ಫೋನ್‌ನದ್ದನ್ನು ಬದಲಾಯಿಸುತ್ತವೆ, ಮತ್ತು ಇಂದಿನಿಂದ ಈ ಫೋನ್ %1$s ಆಗಿ ಸಿಂಕ್ ಆಗುತ್ತದೆ. ಸೈನ್-ಇನ್‌ಗಳನ್ನು ಸೇರಿಸಲಾಗಿಲ್ಲ.</string>
 <string name="drive_disconnect_confirm_body">ಸಿಂಕ್ ಮಾಡುವುದು ನಿಲ್ಲುತ್ತದೆ. ನಿಮ್ಮ Drive ನಲ್ಲಿ ಈಗಾಗಲೇ ಇರುವ ಎಲ್ಲವನ್ನೂ ಇರಿಸಲಾಗುತ್ತದೆ, ಮತ್ತು ನೀವು ಮತ್ತೆ ಸಂಪರ್ಕಿಸುವವರೆಗೆ ನಿಮ್ಮ ಇತರ ಸಾಧನಗಳ ಕೇಳುವಿಕೆಯನ್ನು ಈ ಫೋನ್‌ನಲ್ಲಿನ ರೀಪ್ಲೇಯಿಂದ ತೆಗೆದುಹಾಕಲಾಗುತ್ತದೆ.</string>
 <string name="drive_backup_row_subtitle">ನಿಮ್ಮ ಸಾಧನಗಳಾದ್ಯಂತ ರೀಪ್ಲೇ ಅನ್ನು ಬ್ಯಾಕಪ್ ಮಾಡಿ ಮತ್ತು ಸಿಂಕ್ ಮಾಡಿ</string>
 <string name="drive_over_cellular">ಮೊಬೈಲ್ ಡೇಟಾ ಮೂಲಕ ಸಿಂಕ್ ಮಾಡಿ</string>
