@@ -284,7 +284,7 @@
 <string name="automix_mode_performance_subtitle">4 ಥ್ರೆಡ್‌ಗಳು · ವೇಗದ ವಿಶ್ಲೇಷಣೆ · ಹೆಚ್ಚಿನ ಶಾಖ ಮತ್ತು ಬ್ಯಾಟರಿ ಬಳಕೆ</string>
 <string name="skip_silence">ಮೌನ ಬಿಟ್ಟುಬಿಡಿ</string>
 <string name="skip_silence_subtitle">ಒಂದು ಸೆಕೆಂಡ್‌ಗಿಂತ ಹೆಚ್ಚಿನ ಅಂತರ ಕತ್ತರಿಸಿ</string>
-<string name="skip_silence_float_subtitle">32-bit ಫ್ಲೋಟ್ ಔಟ್‌ಪುಟ್‌ನಲ್ಲಿ ಲಭ್ಯವಿಲ್ಲ</string>
+<string name="skip_silence_float_subtitle">32-ಬಿಟ್ ಫ್ಲೋಟ್ ಔಟ್‌ಪುಟ್‌ನಲ್ಲಿ ಲಭ್ಯವಿಲ್ಲ</string>
 <string name="content_preferences">ವಿಷಯ ಆದ್ಯತೆ</string>
 <string name="hide_recents">\'ಇತ್ತೀಚಿನ\' ಮರೆಮಾಡಿ</string>
 <string name="hide_home_videos">ಹೋಂ ನಿಂದ ವಿಡಿಯೊಗಳನ್ನು ಮರೆಮಾಡಿ</string>
@@ -352,10 +352,10 @@
 <string name="font">ಫಾಂಟ್</string>
 <string name="font_default">ಡೀಫಾಲ್ಟ್</string>
 <string name="font_legacy">ಲೆಗಸಿ</string>
-<string name="font_baloo" translatable="false">Baloo Tamma 2</string>
+
 <string name="font_default_subtitle">SF Pro Display · Apple Music ತೂಕಗಳು</string>
 <string name="font_legacy_subtitle">SF Pro Display · ಮೂಲ ಭಾರೀ ತೂಕಗಳು</string>
-<string name="font_baloo_subtitle" translatable="false">Baloo Tamma 2</string>
+
 <string name="font_footer">Apple Music ಗೆ ಹೊಂದಿಸುವ ಮೊದಲು ಆ್ಯಪ್ ಬಳಸುತ್ತಿದ್ದ ಭಾರವಾದ, ಬಿಗಿಯಾದ ಟೈಪ್ ಅನ್ನು ಲೆಗಸಿ ಮರಳಿ ತರುತ್ತದೆ.</string>
 <string name="reduce_animation">ಅನಿಮೇಷನ್ ಕಡಿಮೆ ಮಾಡಿ</string>
 <string name="reduce_animation_subtitle">ಮುಖ್ಯ ಪ್ಲೇಯರ್‌ನ ಗ್ರೇಡಿಯಂಟ್ ಚಲಿಸುವ ಬದಲು ಸ್ಥಿರಗೊಳಿಸುತ್ತದೆ</string>
@@ -382,16 +382,16 @@
 <string name="artist_signatures_url">ಸಹಿ API URL</string>
 <string name="artist_signatures_url_hint">https://signatures.example.com</string>
 <string name="artist_signatures_unconfigured">ಕಾನ್ಫಿಗರ್ ಮಾಡಲಾಗಿಲ್ಲ — API URL ಹೊಂದಿಸಲು ತಟ್ಟಿ</string>
-<string name="artist_signatures_test_failed">ಆ URL ನಲ್ಲಿ API ಅನ್ನು ಸಂಪರ್ಕಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ</string>
+<string name="artist_signatures_test_failed">ಆ URL ನಲ್ಲಿ API ಅನ್ನು ಸಂಪರ್ಕಿಸಲು ಆಗಲಿಲ್ಲ</string>
 <string name="synced_lyrics">ಸಿಂಕ್ ಆದ ಸಾಹಿತ್ಯ</string>
 <string name="synced_lyrics_subtitle">ಹಾಡಿದಂತೆ ಪ್ಲೇಯರ್‌ನಲ್ಲಿ ಪದಗಳನ್ನು ಬೆಳಗಿಸುತ್ತದೆ</string>
 <string name="hide_lyrics_preview">ಸಾಹಿತ್ಯ ಮರೆಮಾಡಿ</string>
 <string name="hide_lyrics_preview_subtitle">ಮುಖ್ಯ ಪ್ಲೇಯರ್ ಪರದೆಯಲ್ಲಿ ಸಾಹಿತ್ಯದ ಸಾಲನ್ನು ಮರೆಮಾಡುತ್ತದೆ</string>
 <string name="lyrics_sources">ಸಾಹಿತ್ಯದ ಮೂಲಗಳು</string>
 <string name="song_cache_limit">ಹಾಡುಗಳ ಕ್ಯಾಶ್ ಮಿತಿ</string>
-<string name="clear_song_cache">ಹಾಡುಗಳ ಕ್ಯಾಶ್ ತೆರವುಗೊಳಿಸಿ</string>
+<string name="clear_song_cache">ಹಾಡುಗಳ ಕ್ಯಾಶ್ ತೆರವು</string>
 <string name="clear_song_cache_subtitle">ಡೌನ್‌ಲೋಡ್ ಮಾಡಿದ ಆಡಿಯೊ ಬಳಸಿದ ಜಾಗವನ್ನು ಮುಕ್ತಗೊಳಿಸುತ್ತದೆ</string>
-<string name="clear_image_cache">ಚಿತ್ರಗಳ ಕ್ಯಾಶ್ ತೆರವುಗೊಳಿಸಿ</string>
+<string name="clear_image_cache">ಚಿತ್ರಗಳ ಕ್ಯಾಶ್ ತೆರವು</string>
 <string name="clear_image_cache_subtitle">ಆಲ್ಬಂ ಚಿತ್ರ ಬಳಸಿದ ಜಾಗವನ್ನು ಮುಕ್ತಗೊಳಿಸುತ್ತದೆ</string>
 <string name="play_next_on_swipe">ಸ್ವೈಪ್ ಮಾಡಿದಾಗ ಮುಂದೆ ಪ್ಲೇ ಮಾಡಿ</string>
 <string name="dont_repeat_songs">ಪ್ರಸ್ತುತ ಸೆಷನ್‌ನಲ್ಲಿ ಹಾಡುಗಳನ್ನು ಪುನರಾವರ್ತಿಸಬೇಡಿ</string>
@@ -403,8 +403,8 @@
 <string name="hide_status_bar_in_player_subtitle">ಮುಖ್ಯ ಪ್ಲೇಯರ್ ತೆರೆದಿರುವಾಗ ಗಡಿಯಾರ, ಬ್ಯಾಟರಿ ಮತ್ತು ಅಧಿಸೂಚನೆ ಐಕಾನ್‌ಗಳನ್ನು ಮರೆಮಾಡುತ್ತದೆ</string>
 <string name="hide_song_status">ಹಾಡಿನ ಸ್ಥಿತಿ ಮರೆಮಾಡಿ</string>
 <string name="show_queue_history">ಸರದಿ ಇತಿಹಾಸ ತೋರಿಸಿ</string>
-<string name="show_queue_history_subtitle">ಸರದಿಯಲ್ಲಿ ಈಗ ಪ್ಲೇ ಆಗುತ್ತಿದೆ ಮೇಲ್ಭಾಗದಲ್ಲಿ ಹಿಂದೆ ಪ್ಲೇ ಮಾಡಿದ 25 ಹಾಡುಗಳವರೆಗೆ ತೋರಿಸಿ</string>
-<string name="hide_song_status_subtitle">ಮುಖ್ಯ ಪ್ಲೇಯರ್‌ನಲ್ಲಿ “ಇಲ್ಲಿಂದ ಪ್ಲೇ ಆಗುತ್ತಿದೆ” ಅಥವಾ “ಇವರಿಂದ ಪ್ಲೇ ಆಗಿದೆ” ಪಠ್ಯವನ್ನು ಮರೆಮಾಡುತ್ತದೆ</string>
+<string name="show_queue_history_subtitle">ಸರದಿಯಲ್ಲಿ \'ಈಗ ಪ್ಲೇ ಆಗುತ್ತಿದೆ\' ಮೇಲ್ಭಾಗದಲ್ಲಿ ಹಿಂದೆ ಪ್ಲೇ ಮಾಡಿದ 25 ಹಾಡುಗಳವರೆಗೆ ತೋರಿಸಿ</string>
+<string name="hide_song_status_subtitle">ಮುಖ್ಯ ಪ್ಲೇಯರ್‌ನಲ್ಲಿ \'ಇಲ್ಲಿಂದ ಪ್ಲೇ ಆಗುತ್ತಿದೆ\' ಅಥವಾ \'ಇವರಿಂದ ಪ್ಲೇ ಆಗಿದೆ\' ಪಠ್ಯವನ್ನು ಮರೆಮಾಡುತ್ತದೆ</string>
 <string name="off">ಆಫ್</string>
 <string name="low">ಕಡಿಮೆ</string>
 <string name="medium">ಮಧ್ಯಮ</string>
@@ -420,7 +420,7 @@
 <string name="show_total_duration">ಒಟ್ಟು ಅವಧಿಯನ್ನು ತೋರಿಸಿ</string>
 <string name="show_total_duration_subtitle">ಉಳಿದ ಸಮಯದ ಬದಲಿಗೆ ಹಾಡಿನ ಪೂರ್ಣ ಉದ್ದವನ್ನು ತೋರಿಸುತ್ತದೆ</string>
 <string name="animated_cover_art_subtitle">ಸ್ಥಿರ ಸ್ಲೀವ್ ಬದಲಿಗೆ ಕೆಲವು ಬಿಡುಗಡೆಗಳಲ್ಲಿ ಬರುವ ಲೂಪಿಂಗ್ ವಿಡಿಯೊವನ್ನು ಪ್ಲೇ ಮಾಡುತ್ತದೆ</string>
-<string name="dont_repeat_songs_subtitle">ಈ ಸೆಷನ್‌ನಲ್ಲಿ ಈಗಾಗಲೇ ಪ್ಲೇ ಮಾಡಿದ ಅಥವಾ ಶಿಫಾರಸು ಮಾಡಿದ ಹಾಡನ್ನು AutoPlay ಸೂಚಿಸುವುದಿಲ್ಲ</string>
+<string name="dont_repeat_songs_subtitle">ಈ ಸೆಷನ್‌ನಲ್ಲಿ ಈಗಾಗಲೇ ಪ್ಲೇ ಮಾಡಿದ ಅಥವಾ ಶಿಫಾರಸಿದ ಹಾಡನ್ನು AutoPlay ಸೂಚಿಸುವುದಿಲ್ಲ</string>
 <string name="download_quality_subtitle">ಯಾವುದೇ ಸಂಪರ್ಕವಿರಲಿ ಪ್ರತಿ ಹಾಡು‌ಗೆ %1$s</string>
 <string name="filter_non_music_audio">ಸಂಗೀತೇತರ ಆಡಿಯೊ ಫಿಲ್ಟರ್ ಮಾಡಿ</string>
 <string name="filter_non_music_audio_subtitle">30 ಸೆಕೆಂಡ್‌ಗಿಂತ ಕಡಿಮೆ ಕ್ಲಿಪ್‌ಗಳು, WAV ಫೈಲ್‌ಗಳು, ಧ್ವನಿ ಟಿಪ್ಪಣಿಗಳು, ರೆಕಾರ್ಡಿಂಗ್‌ಗಳು ಮತ್ತು ಸಿಸ್ಟಮ್ ಧ್ವನಿಗಳನ್ನು ಮರೆಮಾಡುತ್ತದೆ</string>
@@ -431,10 +431,10 @@
 <string name="beta">ಬೀಟಾ</string>
 <string name="refresh_rate">ರಿಫ್ರೆಶ್ ದರ</string>
 <string name="high_performance_before_enabling">ಸಕ್ರಿಯವಾಗಿಸುವ ಮೊದಲು</string>
-<string name="high_performance_battery_warning">ಮೊದಲು BitChord ನ ಬ್ಯಾಟರಿ ಬಳಕೆಯನ್ನು ನಿರ್ಬಂಧರಹಿತ (Unrestricted) ಗೆ ಹೊಂದಿಸಿ. ಹೆಚ್ಚಿನ ರಿಫ್ರೆಶ್ ದರಗಳು ಹೆಚ್ಚು ಬ್ಯಾಟರಿ, CPU ಮತ್ತು GPU ಬಳಸುತ್ತವೆ ಮತ್ತು ನಿಮ್ಮ ಸಾಧನವನ್ನು ಬಿಸಿ ಮಾಡಬಹುದು.</string>
-<string name="open_battery_settings">ಬ್ಯಾಟರಿ ಸಂಯೋಜನೆಗಳನ್ನು ತೆರೆಯಿರಿ</string>
-<string name="enable_high_performance_title">ಹೆಚ್ಚಿನ ಕಾರ್ಯಕ್ಷಮತೆ ಮೋಡ್ ಸಕ್ರಿಯಗೊಳಿಸುವುದೇ?</string>
-<string name="enable_high_performance_confirmation">BitChord ನ ಬ್ಯಾಟರಿ ಬಳಕೆಯನ್ನು ನಿರ್ಬಂಧರಹಿತ (Unrestricted) ಗೆ ಹೊಂದಿಸಿದ್ದರೆ ಮಾತ್ರ ಸಕ್ರಿಯಗೊಳಿಸಿ. ಸಾಧನವು ಬಿಸಿಯಾದಾಗ ಅಥವಾ ಬ್ಯಾಟರಿ ಕಡಿಮೆಯಾದಾಗ Android ಇನ್ನೂ ರಿಫ್ರೆಶ್ ದರವನ್ನು ಮಿತಿಗೊಳಿಸಬಹುದು.</string>
+<string name="high_performance_battery_warning">ಮೊದಲು BitChord ನ ಬ್ಯಾಟರಿ ಬಳಕೆಯನ್ನು \'ನಿರ್ಬಂಧರಹಿತ\' ಕ್ಕೆ ಹೊಂದಿಸಿ. ಹೆಚ್ಚಿನ ರಿಫ್ರೆಶ್ ದರಗಳು ಹೆಚ್ಚು ಬ್ಯಾಟರಿ, CPU ಮತ್ತು GPU ಬಳಸುತ್ತವೆ ಮತ್ತು ನಿಮ್ಮ ಸಾಧನವನ್ನು ಬಿಸಿ ಮಾಡಬಹುದು.</string>
+<string name="open_battery_settings">ಬ್ಯಾಟರಿ ಸಂಯೋಜನೆ ತೆರೆಯಿರಿ</string>
+<string name="enable_high_performance_title">ಹೆಚ್ಚಿನ ಕಾರ್ಯಕ್ಷಮತೆ ಮೋಡ್ ಸಕ್ರಿಯವಾಗಿಸುವುದೇ?</string>
+<string name="enable_high_performance_confirmation">BitChord ನ ಬ್ಯಾಟರಿ ಬಳಕೆಯನ್ನು \'ನಿರ್ಬಂಧರಹಿತ\' ಕ್ಕೆ ಹೊಂದಿಸಿದ್ದರೆ ಮಾತ್ರ ಸಕ್ರಿಯವಾಗಿಸಿ. ಸಾಧನವು ಬಿಸಿಯಾದಾಗ ಅಥವಾ ಬ್ಯಾಟರಿ ಕಡಿಮೆಯಾದಾಗ Android ಇನ್ನೂ ರಿಫ್ರೆಶ್ ದರವನ್ನು ಮಿತಿಗೊಳಿಸಬಹುದು.</string>
 <string name="enable">ಸಕ್ರಿಯ</string>
 <string name="not_yet">ಇನ್ನೂ ಇಲ್ಲ</string>
 <string name="activity">ಚಟುವಟಿಕೆ</string>
@@ -460,28 +460,28 @@
 <string name="translation_language_subtitle">ಆ್ಯಪ್ ಭಾಷೆ ಅನುಸರಿಸುತ್ತದೆ</string>
 <string name="search_languages">ಭಾಷೆ ಹುಡುಕಿ</string>
 <string name="no_languages_match">ಯಾವುದೇ ಭಾಷೆ ಹೊಂದಲಿಲ್ಲ</string>
-<string name="connect_account_first">ಮೊದಲು ಖಾತೆಯನ್ನು ಸಂಪರ್ಕಿಸಿ</string>
-<string name="connected_presence_off">ಸಂಪರ್ಕಗೊಂಡಿದೆ, ಪ್ರೆಸೆನ್ಸ್ ಆಫ್</string>
+<string name="connect_account_first">ಮೊದಲು ಖಾತೆ ಸಂಪರ್ಕಿಸಿ</string>
+<string name="connected_presence_off">ಸಂಪರ್ಕವಾಗಿದೆ, ಪ್ರೆಸೆನ್ಸ್ ಆಫ್</string>
 <string name="copy_log">ಲಾಗ್ ನಕಲಿಸಿ</string>
 <string name="couldnt_find">%1$s ಸಿಗಲಿಲ್ಲ</string>
-<string name="couldnt_open_link">ಆ ಲಿಂಕ್ ತೆರೆಯಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ</string>
+<string name="couldnt_open_link">ಆ ಲಿಂಕ್ ತೆರೆಯಲು ಆಗಲಿಲ್ಲ</string>
 <string name="create_playlist">ಪ್ಲೇಪಟ್ಟಿ ರಚಿಸಿ</string>
-<string name="customize_card">ಕಾರ್ಡ್ ಕಸ್ಟಮೈಸ್ ಮಾಡಿ</string>
-<string name="customize_card_subtitle">ಸ್ಥಿತಿ, ಪದಗಳು ಮತ್ತು ಎರಡೂ ಬಟನ್‌ಗಳು</string>
+<string name="customize_card">ಕಾರ್ಡ್ ಸಂಪಾದಿಸಿ</string>
+<string name="customize_card_subtitle">ಸ್ಥಿತಿ, ಪದ ಮತ್ತು ಎರಡೂ ಬಟನ್‌ಗಳು</string>
 <string name="delete">ಅಳಿಸಿ</string>
 <string name="disconnect">ಸಂಪರ್ಕ ಕಡಿ</string>
 <string name="discord">Discord</string>
 <string name="discord_account">Discord ಖಾತೆ</string>
-<string name="discord_button_variables">{song_name}, {artist_name} ಮತ್ತು {album_name} ಅನ್ನು ಪ್ರಸ್ತುತ ಹಾಡು‌ನೊಂದಿಗೆ ಬದಲಾಯಿಸಲಾಗುತ್ತದೆ.</string>
-<string name="discord_buttons_footer">{song_name}, {artist_name} ಮತ್ತು {album_name} ಅನ್ನು ಹಾಡು‌ನೊಂದಿಗೆ ಬದಲಾಯಿಸಲಾಗುತ್ತದೆ. ಮೊದಲ ಬಟನ್ YouTube Music ನಲ್ಲಿ ಹಾಡನ್ನು ತೆರೆಯುತ್ತದೆ ಮತ್ತು ಎರಡನೆಯದು ಈ ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ತೆರೆಯುತ್ತದೆ.</string>
-<string name="discord_presence_footer">ಹಾಡು, ಸ್ಥಾನ ಅಥವಾ ಪ್ಲೇಬ್ಯಾಕ್ ಸ್ಥಿತಿ ಬದಲಾದಾಗ ಕಾರ್ಡ್ ಅಪ್‌ಡೇಟ್ ಆಗುತ್ತದೆ. ಪ್ಲೇಬ್ಯಾಕ್ ನಿಂತಾಗ ಅದು ತೆರವುಗೊಳ್ಳುತ್ತದೆ.</string>
+<string name="discord_button_variables">{song_name}, {artist_name} ಮತ್ತು {album_name} ಅನ್ನು ಪ್ರಸ್ತುತ ಹಾಡಿನೊಂದಿಗೆ ಬದಲಿಸುತ್ತದೆ.</string>
+<string name="discord_buttons_footer">{song_name}, {artist_name} ಮತ್ತು {album_name} ಅನ್ನು ಹಾಡಿನೊಂದಿಗೆಬದಲಾಯಿಸಲಾಗುತ್ತದೆ. ಮೊದಲ ಬಟನ್ YouTube Music ನಲ್ಲಿ ಹಾಡನ್ನು ತೆರೆಯುತ್ತದೆ ಮತ್ತು ಎರಡನೆಯದು ಈ ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ತೆರೆಯುತ್ತದೆ.</string>
+<string name="discord_presence_footer">ಹಾಡು, ಸ್ಥಾನ ಅಥವಾ ಪ್ಲೇಬ್ಯಾಕ್ ಸ್ಥಿತಿ ಬದಲಾದಾಗ ಕಾರ್ಡ್ ನವೀಕರಿಸುತ್ತದೆ. ಪ್ಲೇಬ್ಯಾಕ್ ನಿಂತಾಗ ಅದು ತೆರವಾತ್ತದೆ.</string>
 <string name="discord_show_audio_quality">ಆಡಿಯೊ ಗುಣಮಟ್ಟ ತೋರಿಸಿ</string>
 <string name="discord_show_audio_quality_subtitle">ಪ್ರೆಸೆನ್ಸ್ ಕಾರ್ಡ್‌ನಲ್ಲಿ ಹೈ-ರೆಸ್, ಲಾಸ್‌ಲೆಸ್ ಮತ್ತು Dolby ವಿಶೇಷಣಗಳು</string>
-<string name="discord_sign_in_footer">ಸೈನ್ ಇನ್ ಮಾಡುವುದರಿಂದ Discord ನ ಲಾಗಿನ್ ಪುಟ ತೆರೆಯುತ್ತದೆ. BitChord ನಲ್ಲಿ ಏನನ್ನೂ ಟೈಪ್ ಮಾಡಲಾಗುವುದಿಲ್ಲ.</string>
+<string name="discord_sign_in_footer">ಸೈನ್ ಇನ್ ಮಾಡುವುದರಿಂದ Discord ನ ಲಾಗಿನ್ ಪುಟ ತೆರೆಯುತ್ತದೆ. BitChord ನಲ್ಲಿ ಏನನ್ನೂ ಟೈಪ್ ಮಾಡಲು ಆಗುವುದಿಲ್ಲ.</string>
 <string name="discord_token">Discord ಟೋಕನ್</string>
-<string name="discord_token_description">ನಿಮ್ಮ Discord ಖಾತೆ ಟೋಕನ್ ಅನ್ನು ಅಂಟಿಸಿ. ಇದು ಈ ಸಾಧನದಲ್ಲಿ ಎನ್‌ಕ್ರಿಪ್ಟ್ ಆಗಿ ಉಳಿಯುತ್ತದೆ ಮತ್ತು Discord ಗೆ ಮಾತ್ರ ಕಳುಹಿಸಲಾಗುತ್ತದೆ.</string>
+<string name="discord_token_description">ನಿಮ್ಮ Discord ಖಾತೆ ಟೋಕನ್ ಅನ್ನು ಅಂಟಿಸಿ. ಇದು ಈ ಸಾಧನದಲ್ಲಿ ಎನ್‌ಕ್ರಿಪ್ಟ್ ಆಗಿ ಉಳಿಯುತ್ತದೆ ಮತ್ತು Discord ಗೆ ಮಾತ್ರ ಕಳಿಸಲಾಗುತ್ತದೆ.</string>
 <string name="discord_token_rejected">Discord ಆ ಟೋಕನ್ ಅನ್ನು ತಿರಸ್ಕರಿಸಿದೆ.</string>
-<string name="discord_token_warning">ಆ್ಯಪ್‌ಗಳಿಗೆ ನಿಮ್ಮ ಪ್ರೆಸೆನ್ಸ್ ಹೊಂದಿಸಲು Discord API ಅನ್ನು ನೀಡುವುದಿಲ್ಲ, ಆದ್ದರಿಂದ ಈ ವೈಶಿಷ್ಟ್ಯವು ನಿಮ್ಮ ಖಾತೆಯಾಗಿ ಸೈನ್ ಇನ್ ಆಗುತ್ತದೆ ಮತ್ತು Discord ನ ಪ್ರೋಟೋಕಾಲ್ ಅನ್ನು ಬಳಸುತ್ತದೆ. ನಿಮ್ಮ ಟೋಕನ್ ಈ ಸಾಧನದಲ್ಲಿ ಎನ್‌ಕ್ರಿಪ್ಟ್ ಆಗಿ ಉಳಿಯುತ್ತದೆ ಮತ್ತು Discord ಗೆ ಮಾತ್ರ ಕಳುಹಿಸಲಾಗುತ್ತದೆ. ಇದು ನಿಮ್ಮ ಪೂರ್ಣ ಖಾತೆಗೆ ಪ್ರವೇಶವನ್ನು ನೀಡುತ್ತದೆ, ಮತ್ತು ಖಾತೆ ಆಟೋಮೇಷನ್ Discord ನ ನಿಯಮಗಳನ್ನು ಉಲ್ಲಂಘಿಸುತ್ತದೆ. ನೀವು ಆ ಅಪಾಯವನ್ನು ಒಪ್ಪಿಕೊಂಡರೆ ಮಾತ್ರ ಇದನ್ನು ಬಳಸಿ.</string>
+<string name="discord_token_warning">ಆ್ಯಪ್‌ಗಳಿಗೆ ನಿಮ್ಮ ಪ್ರೆಸೆನ್ಸ್ ಹೊಂದಿಸಲು Discord API ಅನ್ನು ನೀಡುವುದಿಲ್ಲ, ಆದ್ದರಿಂದ ಈ ಫೀಚರ್ ನಿಮ್ಮ ಖಾತೆಯಾಗಿ ಸೈನ್ ಇನ್ ಆಗುತ್ತದೆ ಮತ್ತು Discord ನ ಪ್ರೋಟೋಕಾಲ್ ಅನ್ನು ಬಳಸುತ್ತದೆ. ನಿಮ್ಮ ಟೋಕನ್ ಈ ಸಾಧನದಲ್ಲಿ ಎನ್‌ಕ್ರಿಪ್ಟ್ ಆಗಿ ಉಳಿಯುತ್ತದೆ ಮತ್ತು Discord ಗೆ ಮಾತ್ರ ಕಳಿಸಲಾಗುತ್ತದೆ. ಇದು ನಿಮ್ಮ ಪೂರ್ಣ ಖಾತೆಗೆ ಪ್ರವೇಶ ನೀಡುತ್ತದೆ, ಮತ್ತು ಖಾತೆ ಆಟೋಮೇಷನ್ Discord ನ ನಿಯಮಗಳನ್ನು ಉಲ್ಲಂಘಿಸುತ್ತದೆ. ನೀವು ಆ ಅಪಾಯ ಒಪ್ಪಿಕೊಂಡರೆ ಮಾತ್ರ ಇದನ್ನು ಬಳಸಿ.</string>
 <string name="dislike">ಇಷ್ಟವಿಲ್ಲ</string>
 <string name="done">ಮುಗಿದಿದೆ</string>
 <string name="download">ಡೌನ್‌ಲೋಡ್</string>
