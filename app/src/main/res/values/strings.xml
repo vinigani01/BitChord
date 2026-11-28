@@ -1501,4 +1501,8 @@
     <string name="replay_year_summary_minutes">Minutes listened</string>
     <string name="replay_year_mute">Mute the story</string>
     <string name="replay_year_unmute">Unmute the story</string>
+    
+    <string name="paxsenix_api_key">PaxSenix API key</string>
+    <string name="paxsenix_api_key_configured">PaxSenix API key — configured</string>
+    <string name="paxsenix_api_key_missing">PaxSenix API key — optional, not configured</string>
 </resources>
