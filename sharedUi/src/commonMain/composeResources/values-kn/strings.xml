@@ -31,7 +31,7 @@
     <string name="failed">ವಿಫಲವಾಗಿದೆ</string>
     <string name="hi_res_lossless">ಹೈ-ರೆಸ್ ಲಾಸ್‌ಲೆಸ್</string>
     <string name="high_quality">ಉತ್ತಮ ಗುಣಮಟ್ಟ</string>
-    <string name="high_quality_upgrading">ಉತ್ತಮ ಗುಣಮಟ್ಟಕ್ಕೆ ಅಪ್‌ಗ್ರೇಡ್ ಆಗುತ್ತಿದೆ</string>
+    <string name="high_quality_upgrading">ಉತ್ತಮ ಗುಣಮಟ್ಟಕ್ಕೆ ನವೀಕರಿಸಿ</string>
     <string name="increase_lyrics_offset">ಸಾಹಿತ್ಯದ ಆಫ್‌ಸೆಟ್ ಹೆಚ್ಚಿಸಿ</string>
     <string name="instrumental">ವಾದ್ಯ ಸಂಗೀತ</string>
     <string name="like">ಇಷ್ಟ</string>
@@ -45,38 +45,38 @@
     <string name="listen_together_open">ಒಟ್ಟಿಗೆ ಕೇಳಿ</string>
     <string name="listen_together_open_count">ಒಟ್ಟಿಗೆ ಕೇಳುತ್ತಿದ್ದಾರೆ · %1$d</string>
     <string name="listen_together_you">ನೀವು</string>
-    <string name="mixing">ಮಿಶ್ರಣಗೊಳಿಸಲಾಗುತ್ತಿದೆ</string>
+    <string name="mixing">ಮಿಶ್ರಿಸಲಾಗುತ್ತಿದೆ</string>
     <string name="lossless">ಲಾಸ್‌ಲೆಸ್</string>
     <string name="lyrics_already_in_language">ಈ ಸಾಹಿತ್ಯ ಈಗಾಗಲೇ %1$s ಭಾಷೆಯಲ್ಲಿದೆ</string>
     <string name="lyrics_already_romanized">ಈ ಸಾಹಿತ್ಯ ಈಗಾಗಲೇ ಲ್ಯಾಟಿನ್ ಅಕ್ಷರಗಳಲ್ಲಿದೆ</string>
     <string name="lyrics_by">%1$s ಅವರ ಸಾಹಿತ್ಯ</string>
     <string-array name="lyrics_intro_lines">
-        <item>ಬೀಟ್ ಶುರುವಾಗುತ್ತಿದೆ</item>
+
         <item>ಹಾಡು ಶುರುವಾಗುತ್ತಿದೆ</item>
         <item>ಸಿದ್ಧತೆ ನಡೆಯುತ್ತಿದೆ</item>
-        <item>ಮೂಡ್ ಸಿದ್ಧವಾಗುತ್ತಿದೆ</item>
-        <item>ಮೊದಲು ಬೇಸ್, ನಂತರ ಪದಗಳು</item>
+
+        <item>ಮೊದಲು ಭಾವನೆ, ನಂತರ ಪದಗಳು</item>
         <item>ಸ್ವಲ್ಪ ಕಾಯಿರಿ</item>
-        <item>ಸಂಗೀತದ ಏರಿಳಿತವನ್ನು ಅನುಭವಿಸಿ</item>
+        <item>ಸಂಗೀತದ ಏರಿಳಿತ ಅನುಭವಿಸಿ</item>
         <item>ಸದ್ಯಕ್ಕೆ ಸಂಗೀತದ ಲಯ ಮಾತ್ರ</item>
         <item>ಮುಖ್ಯ ಸಾಲು ಬರಲಿದೆ</item>
-        <item>ಸಂಗೀತಕ್ಕೆ ಸ್ವಲ್ಪ ಅವಕಾಶ ನೀಡಿ</item>
+        <item>ಇನ್ನೇನು ಸಿದ್ಧವಾಗಿದೆ</item>
         <item>ಈಗ ಗಾಯನದ ಸರದಿ</item>
-        <item>ಮೊದಲ ಸ್ವರಗಳು ಕೇಳಿಬಂದಿವೆ</item>
+        <item>ಮೊದಲ ಸ್ವರಗಳು ಕೇಳಿಬರಲಿವೆ</item>
     </string-array>
     <string-array name="lyrics_loading_lines">
-        <item>ಸಾಹಿತ್ಯವನ್ನು ತರಲಾಗುತ್ತಿದೆ</item>
-        <item>ಪದಗಳನ್ನು ಹುಡುಕಲಾಗುತ್ತಿದೆ</item>
-        <item>ಸಾಲುಗಳನ್ನು ತರಲಾಗುತ್ತಿದೆ</item>
-        <item>ಸಾಹಿತ್ಯ ಲೋಡ್ ಆಗುತ್ತಿದೆ</item>
-        <item>ಸಾಹಿತ್ಯದ ಹಾಳೆಯನ್ನು ಪರಿಶೀಲಿಸುತ್ತಿದೆ</item>
+
+        <item>ಪದಗಳಿಗೆ ಹುಡುಕಾಟ</item>
+        <item>ಸಾಲುಗಳು ಬರಲಿವೆ</item>
+        <item>ಸಾಹಿತ್ಯಕ್ಕಾಗಿ ಹುಡುಕಾಟ</item>
+
         <item>ಹಾಡಿನ ಪುಸ್ತಕ ಹುಡುಕಲಾಗುತ್ತಿದೆ</item>
-        <item>ಸಾಹಿತ್ಯದ ಸಾಲುಗಳನ್ನು ಜೋಡಿಸಲಾಗುತ್ತಿದೆ</item>
-        <item>ಪದಗಳು ಬರಲಿವೆ</item>
-        <item>ಆರ್ಕೈವ್‌ಗಳನ್ನು ಪರಿಶೀಲಿಸಲಾಗುತ್ತಿದೆ</item>
-        <item>ಸರಿಯಾದ ಪದಗಳನ್ನು ಹುಡುಕಲಾಗುತ್ತಿದೆ</item>
-        <item>ಸಾಹಿತ್ಯ ಸಿದ್ಧವಾಗುತ್ತಿದೆ</item>
+        <item>ಸಾಲುಗಳನ್ನು ಜೋಡಿಸಲಾಗುತ್ತಿದೆ</item>
         <item>ಪದಗಳು ಬಹುತೇಕ ಸಿಕ್ಕಿವೆ</item>
+        <item>ಕಾಗುಣಿತ ಪರಿಶೀಲಿಸಲಾಗುತ್ತಿದೆ</item>
+        <item>ಇನ್ನೇನು ಪದಗಳು ಬರಲಿವೆ</item>
+        <item>ಸಾಹಿತ್ಯ ಸಿದ್ಧವಾಗುತ್ತಿದೆ</item>
+        <item>ಮೊದಲ ಸಾಲು ಬರಲಿದೆ</item>
     </string-array>
     <string name="lyrics_not_available">ಸಾಹಿತ್ಯ ಲಭ್ಯವಿಲ್ಲ</string>
     <string name="lyrics_offset">ಸಾಹಿತ್ಯದ ಆಫ್‌ಸೆಟ್</string>
