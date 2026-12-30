@@ -142,7 +142,7 @@
 <string name="rich_presence">ರಿಚ್ ಪ್ರೆಸೆನ್ಸ್</string>
 <string name="scrobbling">ಸ್ಕ್ರಾಬ್ಲಿಂಗ್</string>
 <string name="now_playing">ಈಗ ಪ್ಲೇ ಆಗುತ್ತಿದೆ</string>
-<string name="selected">ಆಯ್ಕೆಮಾಡಲಾಗಿದೆ</string>
+<string name="selected">ಆರಿಸಲಾಗಿದೆ</string>
 <string name="select_all">ಎಲ್ಲ ಆರಿಸಿ</string>
   
 <string name="find_a_playlist">ಪ್ಲೇಪಟ್ಟಿ ಹುಡುಕಿ</string>
@@ -604,7 +604,7 @@
 <item quantity="one">%1$d ಹಾಡು ಮುಂದೆ ಪ್ಲೇ ಆಗಲಿದೆ</item>
 <item quantity="other">%1$d ಹಾಡುಗಳು ಮುಂದೆ ಪ್ಲೇ ಆಗಲಿವೆ</item>
 </plurals>
-<string name="song_will_play_next">ಹಾಡು ಮುಂದೆ ಪ್ಲೇ ಆಗುಲಿದೆ</string>
+<string name="song_will_play_next">ಹಾಡು ಮುಂದೆ ಪ್ಲೇ ಆಗಲಿದೆ</string>
 <plurals name="songs_added_to_queue">
 <item quantity="one">%1$d ಹಾಡನ್ನು ಸರದಿಗೆ ಸೇರಿಸಿದೆ</item>
 <item quantity="other">%1$d ಹಾಡುಗಳನ್ನು ಸರದಿಗೆ ಸೇರಿಸಿದೆ</item>
