@@ -1662,4 +1662,12 @@
     <string name="connect_footer">Works on the same Wi-Fi or Ethernet network, on this phone\'s hotspot, and over USB tethering. A paired PC reconnects by itself, even after a restart or an IP address change.</string>
     <string name="connect_download_pc">Download BitChord for PC</string>
     <string name="connect_download_pc_subtitle">The desktop app, free on GitHub</string>
+
+<string name="auto_quick_picks">Quick Picks</string>
+<string name="auto_recents">Recent</string>
+<string name="auto_empty_quick_picks_title">No Quick Picks Yet</string>
+<string name="auto_empty_quick_picks_subtitle">Review your conversations and try again.</string>
+
 </resources>
+
+
